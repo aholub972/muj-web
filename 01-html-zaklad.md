@@ -74,10 +74,10 @@ Obě věci jsme v hodině neprobírali. Zjisti si sám, jak fungují. Odkazy na 
 
 Tagy `<video>` a `<audio>` jsme v hodině neprobírali. Vyber si **jeden z nich**, zjisti si sám, jak se používá, a vlož ho na web (třeba trailer, ukázku písničky, znělku seriálu…).
 
-- [ ] Na jedné stránce je vložené video (`<video>`) **nebo** audio (`<audio>`)
-- [ ] Přehrávač má ovládací prvky (play, pauza, hlasitost)
-- [ ] Soubor je uložený ve složce `media/` a má **maximálně 25 MB**
-- [ ] Nad tagem je v kódu **komentář**, ve kterém jednou větou vysvětlíš, co dělá atribut `controls` a co by se stalo bez něj
+- [✅] Na jedné stránce je vložené video (`<video>`) **nebo** audio (`<audio>`)
+- [✅] Přehrávač má ovládací prvky (play, pauza, hlasitost)
+- [✅] Soubor je uložený ve složce `media/` a má **maximálně 25 MB**
+- [✅] Nad tagem je v kódu **komentář**, ve kterém jednou větou vysvětlíš, co dělá atribut `controls` a co by se stalo bez něj
 
 Příklad:
 ```html
