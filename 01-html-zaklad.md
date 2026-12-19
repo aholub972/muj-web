@@ -93,8 +93,8 @@ Příklad:
 
 Stránku jde rozdělit na části i tagy, které popisují, **co** daná část je.
 
-- [ ] Každá stránka je rozdělená na `<header>`, `<nav>`, `<main>` a `<footer>`
-- [ ] Na `index.html` je nad `<header>` **komentář**, ve kterém 1–2 větami vysvětlíš, k čemu tyto elementy jsou, když stránka vypadá stejně i bez nich
+- [✅] Každá stránka je rozdělená na `<header>`, `<nav>`, `<main>` a `<footer>`
+- [✅] Na `index.html` je nad `<header>` **komentář**, ve kterém 1–2 větami vysvětlíš, k čemu tyto elementy jsou, když stránka vypadá stejně i bez nich
 
 > 📖 Kde hledat: [Struktura dokumentu a webu (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_documents) nebo [HTML Semantic Elements (W3Schools)](https://www.w3schools.com/html/html5_semantic_elements.asp)
 
