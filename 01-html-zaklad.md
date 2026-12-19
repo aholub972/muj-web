@@ -14,16 +14,16 @@
 > 🚀 Jak na to: [návod krok za krokem](00-navod-github.md)
 
 - [✅] Mám účet na GitHubu
-- [✅ ] Mám veřejný (public) repozitář, který se jmenuje přesně `muj-web`
-- [✅ ] Umím do něj commitnout a pushnout
-- [✅ ] Mám zapnuté GitHub Pages a web se mi zobrazuje online
-- [ ] Mám alespoň **5 commitů** se srozumitelnou zprávou
+- [✅] Mám veřejný (public) repozitář, který se jmenuje přesně `muj-web`
+- [✅] Umím do něj commitnout a pushnout
+- [✅] Mám zapnuté GitHub Pages a web se mi zobrazuje online
+- [✅] Mám alespoň **5 commitů** se srozumitelnou zprávou
 
 ### Struktura stránek
-- [ ] Web má alespoň **3 stránky**, hlavní se jmenuje `index.html`
-- [ ] Každá stránka má `<!DOCTYPE html>`, `<html lang="cs">`, `<head>` a `<body>`
-- [ ] Každá stránka má v `<head>` nastavené kódování `<meta charset="UTF-8">`
-- [ ] Každá stránka má vlastní `<title>`, který odpovídá jejímu obsahu
+- [✅] Web má alespoň **3 stránky**, hlavní se jmenuje `index.html`
+- [✅] Každá stránka má `<!DOCTYPE html>`, `<html lang="cs">`, `<head>` a `<body>`
+- [✅] Každá stránka má v `<head>` nastavené kódování `<meta charset="UTF-8">`
+- [✅] Každá stránka má vlastní `<title>`, který odpovídá jejímu obsahu
 
 ### Obsah
 - [ ] Na každé stránce je jeden nadpis `<h1>` a alespoň jeden podnadpis `<h2>`
@@ -31,10 +31,10 @@
 - [ ] Na webu je alespoň jeden seznam (`<ul>` nebo `<ol>`)
 
 ### Tabulka
-- [ ] Na webu je alespoň **1 tabulka** s hlavičkou `<th>`
-- [ ] Tabulka má alespoň **3 sloupce a 4 řádky** s daty
-- [ ] Tabulka dává smysl, porovnává více položek se stejnými vlastnostmi
-- [ ] V tabulce je alespoň jednou použitý `rowspan` **nebo** `colspan`
+- [✅] Na webu je alespoň **1 tabulka** s hlavičkou `<th>`
+- [✅] Tabulka má alespoň **3 sloupce a 4 řádky** s daty
+- [✅] Tabulka dává smysl, porovnává více položek se stejnými vlastnostmi
+- [✅] V tabulce je alespoň jednou použitý `rowspan` **nebo** `colspan`
 
 > 💡 Tip: tabulka se hodí na menu s cenami, postavy a jejich vlastnosti, díly seriálu, otevírací dobu… Dlouhý text o jedné věci do tabulky nepatří, ten patří do odstavce.
 
