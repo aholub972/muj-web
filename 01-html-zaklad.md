@@ -43,8 +43,8 @@
 > - `colspan` (přes více **sloupců**): nadpis *Statistiky* nad sloupci síla / rychlost / životy, řádek *Řada 2* přes celou šířku tabulky, poznámka *Zavřeno* přes všechny časy v otevírací době
 
 ### Odkazy
-- [ ] Na každé stránce je **stejná navigace** s odkazy na všechny stránky webu
-- [ ] Alespoň **2 odkazy na jiné weby**, které se otevřou v nové záložce (`target="_blank"`)
+- [✅] Na každé stránce je **stejná navigace** s odkazy na všechny stránky webu
+- [✅] Alespoň **2 odkazy na jiné weby**, které se otevřou v nové záložce (`target="_blank"`)
 - [ ] Alespoň **1 odkaz na e-mail** (`mailto:`)
 - [ ] Všechny odkazy fungují, žádný nevede „do prázdna“
 
