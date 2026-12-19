@@ -26,9 +26,9 @@
 - [✅] Každá stránka má vlastní `<title>`, který odpovídá jejímu obsahu
 
 ### Obsah
-- [ ] Na každé stránce je jeden nadpis `<h1>` a alespoň jeden podnadpis `<h2>`
-- [ ] Texty jsou rozdělené do odstavců `<p>`
-- [ ] Na webu je alespoň jeden seznam (`<ul>` nebo `<ol>`)
+- [✅] Na každé stránce je jeden nadpis `<h1>` a alespoň jeden podnadpis `<h2>`
+- [✅] Texty jsou rozdělené do odstavců `<p>`
+- [✅] Na webu je alespoň jeden seznam (`<ul>` nebo `<ol>`)
 
 ### Tabulka
 - [✅] Na webu je alespoň **1 tabulka** s hlavičkou `<th>`
@@ -109,7 +109,7 @@ Stránku jde rozdělit na části i tagy, které popisují, **co** daná část 
 
 ### 🥈 Odkazy v rámci stránky
 - [ ] Na delší stránce vytvoř obsah s odkazy, které skočí na konkrétní místo stránky (pomocí atributu `id`)
-- [ ] Na konci stránky přidej odkaz **„Zpět nahoru“**
+- [✅] Na konci stránky přidej odkaz **„Zpět nahoru“**
 
 > 📖 [Odkazy na části dokumentu (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Creating_links#linking_to_specific_parts_of_a_document)
 
