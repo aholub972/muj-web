@@ -45,13 +45,13 @@
 ### Odkazy
 - [✅] Na každé stránce je **stejná navigace** s odkazy na všechny stránky webu
 - [✅] Alespoň **2 odkazy na jiné weby**, které se otevřou v nové záložce (`target="_blank"`)
-- [ ] Alespoň **1 odkaz na e-mail** (`mailto:`)
-- [ ] Všechny odkazy fungují, žádný nevede „do prázdna“
+- [✅] Alespoň **1 odkaz na e-mail** (`mailto:`)
+- [✅] Všechny odkazy fungují, žádný nevede „do prázdna“
 
 ### Obrázky
-- [ ] Na webu jsou alespoň **2 obrázky** (`<img>`)
-- [ ] Každý obrázek má atribut `alt` s krátkým popisem, co na něm je
-- [ ] Obrázky jsou uložené ve složce `img/` a v kódu na ně vede relativní cesta (`img/logo.png`)
+- [✅] Na webu jsou alespoň **2 obrázky** (`<img>`)
+- [✅] Každý obrázek má atribut `alt` s krátkým popisem, co na něm je
+- [✅] Obrázky jsou uložené ve složce `img/` a v kódu na ně vede relativní cesta (`img/logo.png`)
 - [ ] Obrázky se zobrazují i na GitHub Pages, nejen na tvém počítači
 
 > 💡 Tip: GitHub Pages rozlišuje velká a malá písmena. `Logo.PNG` a `logo.png` jsou pro něj dva různé soubory. Pojmenovávej obrázky malými písmeny bez diakritiky a mezer.
